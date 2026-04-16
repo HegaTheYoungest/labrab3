@@ -1,0 +1,21 @@
+name: Collector
+version: 1.0
+main: me.saveliy.collector.CollectorPlugin
+api-version: '1.21'
+
+commands:
+  collector:
+    description: Выдать книги коллекционера
+    aliases: [col]
+
+  collectorreset:
+    description: Сбросить весь прогресс коллекционера
+    aliases: [cr]
+
+  collectorskip:
+    description: Пропустить уровень или все уровни
+    aliases: [cs]
+
+  collectorskipmob:
+    description: Пропустить конкретного моба
+    aliases: [csm]

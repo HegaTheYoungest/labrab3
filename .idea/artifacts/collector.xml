@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="collector">
+    <output-path>$PROJECT_DIR$/out/artifacts/collector</output-path>
+    <root id="archive" name="collector.jar">
+      <element id="module-output" name="CollectorPlugin" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources" />
+    </root>
+  </artifact>
+</component>
